@@ -40,4 +40,4 @@ KBO 2027년 FA 승인 선수의 계약 진행, 기사에 나온 계약가 시나
 
 ## GitHub Pages 공개
 
-저장소의 **Settings → Pages → Build and deployment**에서 **GitHub Actions**를 선택하면 `.github/workflows/pages.yml`이 `main` 브랜치 내용을 Pages에 배포합니다. 저장소가 비공개라면 계정의 Pages 이용 조건을 확인하거나 저장소 공개 범위를 변경해야 할 수 있습니다.
+이 저장소는 빌드 과정이 없는 정적 사이트입니다. **Settings → Pages → Build and deployment**에서 **Deploy from a branch**, `main`, `/(root)`를 선택해 배포합니다. 공개 주소에 사용자 지정 도메인을 연결하면 `sitemap.xml`의 주소도 새 도메인으로 업데이트하세요.
