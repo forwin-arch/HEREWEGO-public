@@ -73,7 +73,6 @@ button, input, select { font: inherit; }
 }
 .ad-slot > span { padding: 4px 7px; background: #eef2eb; color: #687669; font: 9px var(--mono); }
 .ad-slot p { margin: 0; font-size: 10px; }
-.ad-slot > .adsbygoogle { flex: 1 1 auto; min-width: 0; }
 .ad-slot-top { margin-top: 24px; margin-bottom: 0; }
 .ad-slot-search { margin: 13px 0 17px; max-width: none; min-height: 68px; }
 .hero-graphic { width: 420px; height: 420px; position: absolute; top: 100px; right: max(8vw, 40px); opacity: .9; }
