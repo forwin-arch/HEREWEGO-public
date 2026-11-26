@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101913">
+    <meta name="description" content="2027 KBO FA 진행 상황, FA 가격 참고, 구단별 샐러리캡 기준을 확인하세요.">
+    <title>FA 레이더 | 2027 KBO 스토브리그</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3286209025410280" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="FA 레이더 홈">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FA<span class="brand-muted">레이더</span></span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a class="active" href="#tracker">FA 트래커</a>
+        <a href="#teams">구단별 로스터·캡</a>
+        <a href="#sources">출처와 기준</a>
+      </nav>
+      <div class="season-pill"><span class="live-dot"></span> 2026–27 스토브리그</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> KBO FREE AGENT TRACKER · 2027</p>
+          <h1>겨울 야구,<br><em>다음 행선지</em>를 읽다.</h1>
+          <p class="hero-description">FA 선수들의 협상 단계와 기사 속 단서를 한곳에 모았습니다.<br>확정된 계약과 아직 열려 있는 가능성을 구분해 살펴보세요.</p>
+          <a class="hero-link" href="#tracker">선수별 현황 보기 <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="diamond">
+            <span class="base base-top"></span>
+            <span class="base base-right"></span>
+            <span class="base base-bottom"></span>
+            <span class="base base-left"></span>
+            <span class="diamond-center"></span>
+          </div>
+          <span class="graphic-label label-top">2027 / KBO</span>
+          <span class="graphic-label label-bottom">OFFSEASON TRACKER</span>
+          <span class="graphic-spark spark-one">✳</span>
+          <span class="graphic-spark spark-two">✳</span>
+          <span class="graphic-ball"></span>
+        </div>
+        <div class="hero-foot">
+          <span>데이터 기준 <strong>2026.11.26</strong></span>
+          <span>기준 시즌 <strong>2027 KBO</strong></span>
+        </div>
+      </section>
+
+      <aside class="ad-slot ad-slot-top" aria-label="광고 영역">
+        <span>광고</span>
+        <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-3286209025410280"
+          data-ad-slot="3429658259"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <section class="dashboard" aria-label="FA 시장 요약">
+        <div class="dashboard-intro">
+          <div>
+            <p class="eyebrow eyebrow-dark">MARKET SNAPSHOT</p>
+            <h2>지금 시장은</h2>
+          </div>
+          <p>계약 발표와 협상 보도를 기준으로 정리한<br>이번 겨울의 현재 위치입니다.</p>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card stat-highlight">
+            <span class="stat-icon">↗</span>
+            <p>FA 승인 선수</p>
+            <strong><span id="approved-count">22</span><small>명</small></strong>
+            <span class="stat-caption">2027년 FA 권리 행사</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon">✓</span>
+            <p>계약 확정</p>
+            <strong><span id="signed-count">4</span><small>명</small></strong>
+            <span class="stat-caption">원소속팀 잔류 계약</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon">◷</span>
+            <p>시장 진행 중</p>
+            <strong><span id="market-count">18</span><small>명</small></strong>
+            <span class="stat-caption">계약 발표 전</span>
+          </article>
+          <article class="stat-card stat-note">
+            <span class="stat-note-label">MARKET NOTE</span>
+            <strong>아직은<br>잔류가 먼저</strong>
+            <span class="stat-caption">현재까지 확인된 계약은 모두 원소속팀과의 계약입니다.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="tracker-section" id="tracker">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE FA BOARD</p>
+            <h2>선수별 <em>협상 레이더</em></h2>
+          </div>
+          <p class="section-asof">마지막 확인 <strong>2026.11.26</strong></p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="team-filters" id="team-filters" aria-label="구단 필터"></div>
+          <div class="filter-tools">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <span class="visually-hidden">선수 이름 검색</span>
+              <input id="player-search" type="search" placeholder="선수 이름 검색" autocomplete="off">
+            </label>
+            <label class="select-wrap">
+              <span class="visually-hidden">진행 단계 필터</span>
+              <select id="status-filter">
+                <option value="all">전체 단계</option>
+                <option value="signed">계약 확정</option>
+                <option value="contact">접촉·협상 보도</option>
+                <option value="market">시장 진행 중</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <aside class="ad-slot ad-slot-search" aria-label="광고 영역">
+          <span>광고</span>
+          <ins class="adsbygoogle"
+            style="display:block"
+            data-ad-client="ca-pub-3286209025410280"
+            data-ad-slot="3429658259"
+            data-ad-format="auto"
+            data-full-width-responsive="true"></ins>
+          <script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </aside>
+        <div class="results-meta"><span id="result-count">22명</span><span>이적 전망은 공식 발표가 아닌 기사 기반 추정입니다.</span></div>
+        <div class="player-grid" id="player-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>조건에 맞는 선수가 없습니다.</p>
+      </section>
+
+      <section class="teams-section" id="teams">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> CLUB BY CLUB</p>
+            <h2>구단별 <em>로스터·샐러리캡</em></h2>
+          </div>
+          <p class="section-asof">2027 상한 · 2025 공표 보수 기준</p>
+        </div>
+        <div class="cap-overview" id="cap-overview"></div>
+        <div class="team-summary-grid" id="team-summary-grid"></div>
+        <section class="team-detail" id="team-detail" aria-live="polite"></section>
+        <p class="team-footnote">샐러리캡은 구단마다 별도 상한이 아니라 공통 상한입니다. 표시한 단순 차액은 과거 보수에서 계산한 참고값이며 FA 영입 가능액이나 2027 실제 잔여액을 뜻하지 않습니다.</p>
+      </section>
+
+      <section class="method-section" id="sources">
+        <div class="method-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> HOW TO READ THIS</p>
+          <h2>숫자는 예언이 아니라<br><em>현재의 온도</em>입니다.</h2>
+          <p>잔류 전망은 공개된 구단 발언, 선수 접촉·협상 보도, 계약 발표를 바탕으로 한 편집 추정입니다. 공식 확률이나 실제 계약 가능성을 보장하지 않으며, 구체적 보도가 적은 선수는 중립에 가까운 낮은 신뢰도로 표시합니다.</p>
+        </div>
+        <div class="method-details">
+          <div class="method-row">
+            <span class="method-dot dot-confirmed"></span>
+            <div><strong>계약 확정</strong><p>구단 또는 복수 언론이 계약 완료를 보도한 경우</p></div>
+          </div>
+          <div class="method-row">
+            <span class="method-dot dot-reported"></span>
+            <div><strong>접촉·협상 보도</strong><p>구단 관심, 선수 면담 또는 협상 진행이 기사로 확인된 경우</p></div>
+          </div>
+          <div class="method-row">
+            <span class="method-dot dot-market"></span>
+            <div><strong>시장 진행 중</strong><p>FA 승인 및 시장 참여는 확인됐으나 개별 협상 상황은 공개 확인 전인 경우</p></div>
+          </div>
+          <div class="method-row">
+            <span class="method-dot dot-reported"></span>
+            <div><strong>FA 계약가 참고</strong><p>확정 계약은 발표된 계약액, 미계약 선수는 구체적인 기사 시나리오만 표시합니다. 공식 최소 계약가는 정해져 있지 않아 근거 없는 숫자는 표시하지 않습니다.</p></div>
+          </div>
+          <div class="update-note"><span>↻</span> 최신 보도와 계약 발표를 확인해 수동 업데이트합니다.</div>
+        </div>
+      </section>
+
+      <section class="sources-section">
+        <div class="sources-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">SOURCES</p>
+            <h2>보도와 공식 발표</h2>
+          </div>
+          <span>기사 원문은 새 창에서 열립니다.</span>
+        </div>
+        <div class="source-list" id="source-list"></div>
+        <p class="copyright-note">선수·구단 정보와 계약 사실은 각 언론사 및 구단의 보도를 바탕으로 요약했습니다. 사진 출처를 표시하는 것만으로 사용 허가가 생기는 것은 아닙니다. 선수 사진은 촬영자·언론사·구단의 허락 또는 명시적 라이선스를, 구단 마크는 상표·브랜드 사용 허가를 확인해야 하므로 현재는 공식 사진·로고를 싣지 않습니다. 구단 표시는 텍스트 배지로 대체했습니다.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">F</span><span>FA<span class="brand-muted">레이더</span></span></a>
+      <span>2027 KBO FA 시장을 따라가는 비공식 팬 프로젝트</span>
+      <a href="#tracker">맨 위로 ↑</a>
+    </footer>
+  </body>
+</html>
