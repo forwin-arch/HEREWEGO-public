@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://forwin-arch.github.io/HEREWEGO-public/sitemap.xml

@@ -236,6 +236,8 @@ button, input, select { font: inherit; }
 .footer-brand { color: #fff; font-size: 15px; }
 .footer-brand .brand-mark { width: 24px; height: 24px; font-size: 12px; }
 .site-footer > a:last-child { color: #c8d3c9; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.footer-links a:hover { color: #fff; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
 @media (max-width: 1050px) {
@@ -285,5 +287,6 @@ button, input, select { font: inherit; }
   .method-copy h2 { font-size: 29px; }
   .source-list { grid-template-columns: 1fr; }
   .site-footer { min-height: 85px; padding: 16px 22px; gap: 12px; flex-wrap: wrap; }
+  .footer-links { gap: 10px; }
   .site-footer > span { order: 3; width: 100%; }
 }
